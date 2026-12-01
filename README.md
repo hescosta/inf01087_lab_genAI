@@ -4,7 +4,7 @@ A atividade está sendo realizada no dia 1º de dezembro, e o modelo utilizado �
 
 ## Explicação conceitual
 
-link da conversa com o Gemini: https://share.gemini.google/rBbSv85Vkgtn
+link da conversa com o Gemini: https://share.gemini.google/5nkTselMAXEp
 
 Eu pedi para o Gemini Hydrogen (na capacidade de pensamento "low") para explicar o que é um compilador. Perguntei exatamente "O que é o compilador de uma linguagem de programação?", e a IA respondeu de forma correta abrangente, dizendo como um compilador se comporta na maioria das linguagens, bem como desenhou uma tabela de comparação entre compiladores e interpretadores.
 
